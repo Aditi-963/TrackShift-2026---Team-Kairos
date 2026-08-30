@@ -29,7 +29,7 @@ This year we're back — sharper, scoped tighter, and running a decision engine 
 
 ---
 
-## 🎯 The Problem
+##  The Problem
 
 > *Optimizing finite electrical energy deployment while balancing immediate overtake opportunities against long-term race performance and rule compliance.*
 
@@ -45,7 +45,7 @@ Today, this decision is made on instinct, radio chatter, and a strategist's gut 
 
 ---
 
-## 💡 What SURGE Does
+##  What SURGE Does
 
 SURGE is a **live decision-support engine**, not a dashboard. It ingests race-state signals and returns a ranked, explainable recommendation before the window closes.
 
@@ -74,7 +74,7 @@ Unlike a static state-of-charge readout, SURGE runs **live Monte Carlo rollouts 
 
 ---
 
-## 🧠 Why This Is Different (and why it's ours to win)
+##  Why This Is Different (and why it's ours to win)
 
 | | Static SOC Dashboards | **SURGE** |
 |---|---|---|
@@ -86,7 +86,7 @@ Unlike a static state-of-charge readout, SURGE runs **live Monte Carlo rollouts 
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
                     ┌────────────────────┐
@@ -127,7 +127,7 @@ Unlike a static state-of-charge readout, SURGE runs **live Monte Carlo rollouts 
 
 ---
 
-## 📊 Validation Plan
+##  Validation Plan
 
 - [ ] **Backtesting** — run against real historic races (FastF1), compare recommended windows to what actually happened
 - [ ] **Monte Carlo stress-test** — hundreds–thousands of synthetic races vs. greedy/random baseline strategies
@@ -137,7 +137,7 @@ Unlike a static state-of-charge readout, SURGE runs **live Monte Carlo rollouts 
 
 ---
 
-## 📚 Research Foundation
+##  Research Foundation
 
 This isn't built on vibes. The approach is grounded in published race-strategy AI research:
 
@@ -151,7 +151,7 @@ Most existing literature optimizes **tyre and pit-stop timing** as isolated prob
 
 ---
 
-## 🌍 Beyond the Track
+##  Beyond the Track
 
 > *"Motorsport is no longer the destination — it is the proof of concept."*
 
@@ -159,18 +159,18 @@ The underlying pattern — **a finite resource, a timing decision under risk, a 
 
 | Domain | The Same Trade-off |
 |---|---|
-| ⚡ EV Fleets | Regen vs. aggressive acceleration to hit delivery deadlines within a battery budget |
-| 🔋 Grid & Solar Dispatch | Discharge stored energy for a price spike, or hold reserve for peak demand |
-| 🚁 Drone Delivery | Battery budget vs. speed-to-deadline across multi-stop routes |
-| 🏥 Healthcare Triage | Commit scarce ICU oxygen/blood-bank stock now vs. reserve for anticipated demand |
-| 📈 Financial Trading | Timing a risk-budgeted aggressive trade within a daily risk limit |
-| 🏏 Cricket Strategy | Deploying overs, wickets, and reviews under match-defined constraints |
+|  EV Fleets | Regen vs. aggressive acceleration to hit delivery deadlines within a battery budget |
+|  Grid & Solar Dispatch | Discharge stored energy for a price spike, or hold reserve for peak demand |
+|  Drone Delivery | Battery budget vs. speed-to-deadline across multi-stop routes |
+|  Healthcare Triage | Commit scarce ICU oxygen/blood-bank stock now vs. reserve for anticipated demand |
+|  Financial Trading | Timing a risk-budgeted aggressive trade within a daily risk limit |
+|  Cricket Strategy | Deploying overs, wickets, and reviews under match-defined constraints |
 
 SURGE's core engine is domain-agnostic by design — swap the race-state schema for a delivery-route or grid-dispatch schema and the same MCTS + risk-scoring loop applies.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Data**
 - FastF1 (official F1 telemetry & timing feed)
@@ -191,7 +191,7 @@ SURGE's core engine is domain-agnostic by design — swap the race-state schema 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ```bash
 git clone https://github.com/team-kairos/surge.git
@@ -240,7 +240,7 @@ surge/
 
 ---
 
-## 🏎️ Team Kairos
+##  Team Kairos
 
 | Name | Role | Focus |
 |---|---|---|
@@ -251,7 +251,7 @@ surge/
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [x] Idea submission — Problem statement locked, architecture designed
 - [ ] Challenge Day build — full decision engine + live dashboard
@@ -260,7 +260,7 @@ surge/
 
 ---
 
-## 📝 A Note on Data
+##  A Note on Data
 
 Race-state data used for the Challenge Day build combines real historic telemetry (via FastF1) with a synthetic race-state simulator for scenarios beyond what public data covers. This is disclosed per the competition's originality rules — nothing here is presented as live operational F1 data.
 
