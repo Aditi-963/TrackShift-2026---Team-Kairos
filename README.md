@@ -19,7 +19,7 @@ Theme: **AI Motorsport Intelligence** · Problem Statement: **Energy & Overtake 
 
 ---
 
-## 🏁 We've been here before.
+##  We've been here before.
 
 Last year, a version of this team stood in this same building for **TrackShift 2025**, pitching **AEGIS** — an F1 race-strategy visualizer with a Las Vegas circuit demo, a chaos engine, and a genuinely good idea buried under a hackathon-weekend prototype that never got its backend built in time.
 
