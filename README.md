@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ SURGE
+# SURGE
 ### Strategic Utilisation & Risk-Guided Energy Engine
 
 **A real-time decision engine for the hardest call on the pit wall: burn the energy, or bank it.**
@@ -65,7 +65,7 @@ SURGE is a **live decision-support engine**, not a dashboard. It ingests race-st
 │  ─────────────────────────────────────   │
 │  Success probability     71%             │
 │  Energy cost              2.1 MJ         │
-│  Rule compliance          ✅ Within limit │
+│  Rule compliance           Within limit │
 │  Net expected gain        +0.6s / lap    │
 └─────────────────────────────────────────┘
 ```
