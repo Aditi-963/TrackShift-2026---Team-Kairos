@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡SURGE
+# SURGE
 ### Strategic Utilisation & Risk-Guided Energy Engine
 
 **A real-time decision engine for the hardest call on the pit wall: burn the energy, or bank it.**
